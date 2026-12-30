@@ -28,13 +28,13 @@ export function makeRequest(base, question, history = []) {
     .filter((item) => item && ["user", "assistant"].includes(item.role) && typeof item.text === "string")
     .map((item) => ({ role: item.role, content: item.text.slice(0, 4000) }))];
   messages.push({ role: "user", content: question });
-  const model = process.env.NVIDIA_MODEL || "nvidia/nemotron-3.5-bolt-e4b";
+  const model = process.env.NVIDIA_MODEL || "thinkingmachines/inkling-2-mini";
   return {
     model,
     messages,
     stream: false,
-    max_tokens: 700,
-    ...(model === "nvidia/nemotron-3.5-bolt-e4b" ? { chat_template_kwargs: { enable_thinking: false } } : {})
+    max_tokens: 1024,
+    ...(model === "thinkingmachines/inkling-2-mini" ? { reasoning_effort: "low" } : {})
   };
 }
 
