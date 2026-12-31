@@ -1,0 +1,29 @@
+{
+  "entries": [
+    {
+      "question": "¿Cómo es la inscripción?",
+      "answer": "Para ingresar al CONALEP 262 Ocosingo, consulta la convocatoria vigente y confirma con el plantel las fechas y los requisitos. La ficha oficial del trámite reúne información de admisión, inscripción y reinscripción en gob.mx.",
+      "keywords": ["inscripcion", "inscribirme", "admission", "admision", "ingresar", "nuevo ingreso", "requisitos"]
+    },
+    {
+      "question": "¿Qué carreras ofrece el plantel?",
+      "answer": "La oferta de carreras puede cambiar por ciclo escolar. Consulta al CONALEP 262 Ocosingo para confirmar las carreras disponibles y sus turnos. Aún no se ha agregado una lista verificada a esta base.",
+      "keywords": ["carrera", "especialidad", "oferta educativa", "estudiar"]
+    },
+    {
+      "question": "¿Dónde está el plantel?",
+      "answer": "El CONALEP 262 se identifica como el plantel de Ocosingo, Chiapas. Confirma la dirección exacta con el plantel mediante su ficha oficial en gob.mx.",
+      "keywords": ["ubicacion", "donde esta", "direccion", "ocosingo", "domicilio"]
+    },
+    {
+      "question": "¿Cómo es la reinscripción?",
+      "answer": "La reinscripción depende del calendario y las indicaciones del plantel. Consulta la ficha oficial del trámite en gob.mx y confirma las fechas vigentes con control escolar.",
+      "keywords": ["reinscripcion", "reinscribirme", "reinscribir"]
+    },
+    {
+      "question": "¿Cuál es el horario o contacto?",
+      "answer": "No tengo un horario ni un teléfono confirmados en esta base. Consulta la ficha oficial del plantel en gob.mx para localizar el trámite y confirmar los datos con CONALEP Chiapas.",
+      "keywords": ["horario", "telefono", "contacto", "contactar", "correo"]
+    }
+  ]
+}
